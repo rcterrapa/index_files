@@ -1,0 +1,116 @@
+jQuery(function($) {
+
+	$(document).ready(function() {
+		$('#mega-menu-wrap-main-menu #mega-menu-main-menu li.mega-menu-megamenu ul.mega-sub-menu li.mega-menu-row .mega-menu-column ul.mega-sub-menu li.mega-menu-item a').on('click', function() {
+
+			$('.mega-menu-item-has-children').removeClass('mega-toggle-on');
+
+		});
+	});
+
+});
+
+jQuery(function($){
+	$(document).ready(function() {
+	  $('#mega-menu-wrap-main-menu #mega-menu-main-menu li.mega-menu-megamenu ul.mega-sub-menu li.mega-menu-row .mega-menu-column ul.mega-sub-menu li.mega-menu-item a[href*="#"]:not([href="#"])').click(function() {
+	    if (location.pathname.replace(/^\//,'') == this.pathname.replace(/^\//,'') && location.hostname == this.hostname) {
+	      var target = $(this.hash);
+	      target = target.length ? target : $('[name=' + this.hash.slice(1) +']');
+	      if (target.length) {
+	        $('html, body').animate({
+	          scrollTop: target.offset().top
+	        }, 1000);
+	        return false;
+	      }
+	    }
+	  });
+	});
+});
+
+jQuery(function($) {
+
+	$(document).ready(function() {
+		$('li.mega-search a').removeAttr('href');
+
+		$('li.mega-search a').on('click', function() {
+			$('.main-nav .searcher').toggleClass('active');
+		});
+	});
+
+});
+
+jQuery(function($) {
+	$(document).ready(function(){
+
+	    //Check to see if the window is top if not then display button
+	    $(window).scroll(function(){
+	        if ($(this).scrollTop() > 200) {
+	            $('.backToTop').fadeIn('slow');
+	        } else {
+	            $('.backToTop').fadeOut('slow');
+	        }
+	    });
+
+	    //Click event to scroll to top
+	    $('.backToTop').click(function(){
+	        $('html, body').animate({scrollTop : 0},800);
+	        return false;
+	    });
+
+	});
+});
+
+jQuery(function() {
+
+	let preloader = $('.preloader');
+	let btnDestroy = $('#loader-destroy');
+
+	btnDestroy.on('click', function() {
+		preloader.addClass('destroy');
+	});
+
+});
+
+//WOW animations init
+jQuery(function($) {
+	new WOW().init();
+});
+
+/*Nav fixed*/
+jQuery(function($){
+
+	let nav = $('.main-nav');
+	let navPosition = nav.offset().top;
+	let wind = $(window);
+
+	wind.scroll(function() {
+		if(wind.scrollTop() >= navPosition ) {
+			nav.addClass('fixed');
+		} else {
+			nav.removeClass('fixed');
+		}
+	});
+
+	$(document).ready(function() {
+		if(wind.scrollTop() >= navPosition ) {
+			nav.addClass('fixed');
+		} else {
+			nav.removeClass('fixed');
+		}
+	});
+
+});
+
+/*Sliders*/
+jQuery(function($){
+
+	$('.slick-slider').slick({
+		dots: true,
+		autoplay: true,
+		autoplaySpeed: 4000,
+		speed: 500,
+		fade: true,
+  		cssEase: 'linear'
+	});
+
+});

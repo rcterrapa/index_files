@@ -1,0 +1,231 @@
+//Function to change images menu
+jQuery(function($){
+	
+	const beforeMenu = $('#mega-menu-wrap-main-menu #mega-menu-main-menu > li.mega-menu-megamenu > ul.mega-sub-menu');
+    
+	//Funcion para cambios de imagen en mega menu de Productos
+    $(document).ready(function(){
+    	
+        //Linea magnetica - para nevera - domicilio
+    	$('#mega-menu-item-203').hover(function(){
+    		beforeMenu.toggleClass('domicilio');
+    	});
+    	//Linea magnetica - para nevera - cambios
+    	$('#mega-menu-item-204').hover(function(){
+    		beforeMenu.toggleClass('cambios');
+    	});
+    	//Linea magnetica - para nevera - coleccionables
+    	$('#mega-menu-item-205').hover(function(){
+    		beforeMenu.toggleClass('coleccionables');
+    	});
+    	//Linea magnetica - para nevera - marca
+    	$('#mega-menu-item-206').hover(function(){
+    		beforeMenu.toggleClass('marca');
+    	});
+    	//Linea magnetica - para nevera - escribir
+    	$('#mega-menu-item-207').hover(function(){
+    		beforeMenu.toggleClass('escribir');
+    	});
+    	//Linea magnetica - para nevera - cupones
+    	$('#mega-menu-item-208').hover(function(){
+    		beforeMenu.toggleClass('cupones');
+    	});
+    	//Linea magnetica - para nevera - clip-magnetico
+    	$('#mega-menu-item-209').hover(function(){
+    		beforeMenu.toggleClass('clip-magnetico');
+    	});
+    	//Linea magnetica - para nevera - volumen
+    	$('#mega-menu-item-210').hover(function(){
+    		beforeMenu.toggleClass('volumen');
+    	});
+    	//Linea magnetica - para nevera - calendario
+    	$('#mega-menu-item-211').hover(function(){
+    		beforeMenu.toggleClass('calendario');
+    	});
+    	//Linea magnetica - para nevera - recetario
+    	$('#mega-menu-item-212').hover(function(){
+    		beforeMenu.toggleClass('recetario');
+    	});
+    	//Linea magnetica - para nevera - portaretrato
+    	$('#mega-menu-item-213').hover(function(){
+    		beforeMenu.toggleClass('portaretrato');
+    	});
+    	//Linea magnetica - para nevera - portamemos
+    	$('#mega-menu-item-214').hover(function(){
+    		beforeMenu.toggleClass('portamemos');
+    	});
+    	//Linea magnetica - para nevera - planeadores
+    	$('#mega-menu-item-215').hover(function(){
+    		beforeMenu.toggleClass('planeadores');
+    	});
+    	//Linea magnetica - para nevera - tablero-borrable
+    	$('#mega-menu-item-216').hover(function(){
+    		beforeMenu.toggleClass('tablero-borrable');
+    	});
+    	//Linea magnetica - para nevera - percheros
+    	$('#mega-menu-item-217').hover(function(){
+    		beforeMenu.toggleClass('percheros');
+    	});
+    	//Linea magnetica - para nevera - clip-plastico
+    	$('#mega-menu-item-218').hover(function(){
+    		beforeMenu.toggleClass('clip-plastico');
+    	});
+    	//Linea magnetica - para nevera - ficheros
+    	$('#mega-menu-item-219').hover(function(){
+    		beforeMenu.toggleClass('ficheros');
+    	});
+    	//Linea magnetica - para nevera - portavasos
+    	$('#mega-menu-item-220').hover(function(){
+    		beforeMenu.toggleClass('portavasos');
+    	});
+
+    	//Linea magnetica - para decorar - tallimetros
+    	$('#mega-menu-item-222').hover(function(){
+    		beforeMenu.toggleClass('tallimetros');
+    	});
+    	//Linea magnetica - para decorar - colga-puertas
+    	$('#mega-menu-item-223').hover(function(){
+    		beforeMenu.toggleClass('colga-puertas');
+    	});
+    	//Linea magnetica - para decorar - tablero-de-pared
+    	$('#mega-menu-item-224').hover(function(){
+    		beforeMenu.toggleClass('tablero-de-pared');
+    	});
+
+    	//Linea magnetica - para escritorio - separador-libros
+    	$('#mega-menu-item-226').hover(function(){
+    		beforeMenu.toggleClass('separador-libros');
+    	});
+    	//Linea magnetica - para escritorio - bases-magneticas
+    	$('#mega-menu-item-227').hover(function(){
+    		beforeMenu.toggleClass('bases-magneticas');
+    	});
+    	//Linea magnetica - para escritorio - agendas
+    	$('#mega-menu-item-228').hover(function(){
+    		beforeMenu.toggleClass('agendas');
+    	});
+
+    	//Linea magnetica - para divertirse - arma-cuento
+    	$('#mega-menu-item-230').hover(function(){
+    		beforeMenu.toggleClass('arma-cuento');
+    	});
+    	//Linea magnetica - para divertirse - viste-tu-muneco
+    	$('#mega-menu-item-231').hover(function(){
+    		beforeMenu.toggleClass('viste-tu-muneco');
+    	});
+    	//Linea magnetica - para divertirse - partido-de-futbol
+    	$('#mega-menu-item-232').hover(function(){
+    		beforeMenu.toggleClass('partido-de-futbol');
+    	});
+    	//Linea magnetica - para divertirse - para-colorear
+    	$('#mega-menu-item-233').hover(function(){
+    		beforeMenu.toggleClass('para-colorear');
+    	});
+    	//Linea magnetica - para divertirse - rompecabezas
+    	$('#mega-menu-item-234').hover(function(){
+    		beforeMenu.toggleClass('rompecabezas');
+    	});
+    	//Linea magnetica - para divertirse - ruta-gol
+    	$('#mega-menu-item-235').hover(function(){
+    		beforeMenu.toggleClass('ruta-gol');
+    	});
+    	//Linea magnetica - para divertirse - tangram
+    	$('#mega-menu-item-236').hover(function(){
+    		beforeMenu.toggleClass('tangram');
+    	});
+    	//Linea magnetica - para divertirse - busca-pareja
+    	$('#mega-menu-item-237').hover(function(){
+    		beforeMenu.toggleClass('busca-pareja');
+    	});
+    	//Linea magnetica - para divertirse - escalera
+    	$('#mega-menu-item-238').hover(function(){
+    		beforeMenu.toggleClass('escalera');
+    	});
+    	//Linea magnetica - para divertirse - parques
+    	$('#mega-menu-item-239').hover(function(){
+    		beforeMenu.toggleClass('parques');
+    	});
+    	//Linea magnetica - para divertirse - domino
+    	$('#mega-menu-item-240').hover(function(){
+    		beforeMenu.toggleClass('domino');
+    	});
+    	//Linea magnetica - para divertirse - triqui
+    	$('#mega-menu-item-241').hover(function(){
+    		beforeMenu.toggleClass('triqui');
+    	});
+
+    	//Linea magnetica - para puntos de compra - cenefas
+    	$('#mega-menu-item-243').hover(function(){
+    		beforeMenu.toggleClass('cenefas');
+    	});
+    	//Linea magnetica - para puntos de compra - chispas
+    	$('#mega-menu-item-244').hover(function(){
+    		beforeMenu.toggleClass('chispas');
+    	});
+    	//Linea magnetica - para puntos de compra - afiches
+    	$('#mega-menu-item-245').hover(function(){
+    		beforeMenu.toggleClass('afiches');
+    	});
+    	//Linea magnetica - para puntos de compra - avisos
+    	$('#mega-menu-item-246').hover(function(){
+    		beforeMenu.toggleClass('avisos');
+    	});
+
+    	//Linea cleaner - sticker
+    	$('#mega-menu-item-248').hover(function(){
+    		beforeMenu.toggleClass('sticker');
+    	});
+    	//Linea cleaner - fabric
+    	$('#mega-menu-item-249').hover(function(){
+    		beforeMenu.toggleClass('fabric');
+    	});
+    	//Linea cleaner - bag
+    	$('#mega-menu-item-250').hover(function(){
+    		beforeMenu.toggleClass('bag');
+    	});
+
+    	//Linea adhesiva - cocinas
+    	$('#mega-menu-item-252').hover(function(){
+    		beforeMenu.toggleClass('cocinas');
+    	});
+    	//Linea adhesiva - banos
+    	$('#mega-menu-item-253').hover(function(){
+    		beforeMenu.toggleClass('banos');
+    	});
+    	//Linea adhesiva - computadores
+    	$('#mega-menu-item-254').hover(function(){
+    		beforeMenu.toggleClass('computadores');
+    	});
+    	//Linea adhesiva - senalizacion
+    	$('#mega-menu-item-255').hover(function(){
+    		beforeMenu.toggleClass('senalizacion');
+    	});
+    });
+	
+	//Funcion para cambios de imagen en mega menu de temporadas
+	$(document).ready(function() {
+		//calendarios
+    	$('#mega-menu-item-580').hover(function(){
+    		beforeMenu.toggleClass('calendarios');
+    	});
+		//estudio
+    	$('#mega-menu-item-567').hover(function(){
+    		beforeMenu.toggleClass('estudio');
+    	});//madreypadre
+    	$('#mega-menu-item-581').hover(function(){
+    		beforeMenu.toggleClass('madreypadre');
+    	});
+		//madreypadre
+    	$('#mega-menu-item-582').hover(function(){
+    		beforeMenu.toggleClass('amoryamistad');
+    	});//halloween
+    	$('#mega-menu-item-583').hover(function(){
+    		beforeMenu.toggleClass('halloween');
+    	});//navidad
+    	$('#mega-menu-item-584').hover(function(){
+    		beforeMenu.toggleClass('navidad');
+    	});this//Item de prueba
+    	
+	});
+
+});
